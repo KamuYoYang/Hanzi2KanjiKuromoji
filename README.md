@@ -22,7 +22,7 @@ Kuromoji的字典加载需要一定时间，如果不需要使用分析功能请
 
 ## 使用方法
 
-打开[转换网页](https://kanjik.rdfzftxx.xyz/)，在“请输入中文”文本框内输入或粘贴中文，对应的日文会实时翻译在下面的文本框内。
+打开[转换网页](https://kamuyoyang.github.io/Hanzi2KanjiKuromoji/)，在“请输入中文”文本框内输入或粘贴中文，对应的日文会实时翻译在下面的文本框内。
 
 文本框下方的空白区域会出现转换后的汉字列表，点击对应汉字后会跳转到[Sljfaq.Org漢字字典](https://kanji.sljfaq.org/k/)的对应汉字页面。
 
